@@ -5,14 +5,6 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=git21221" alt="git21221" /></a> </p>
 
-- 🔭 I’m currently working on [PlayBeatz](https://github.com/Git21221/PlayBeatz)
-
-- 🌱 I’m currently learning **React, Node, Express**
-
-- 💬 Ask me about **Android, Web, JavaScript**
-
-- 📫 How to reach me **saikatdas40g@gmail.com**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left" style="display: flex; row-gap:10px">
 <a href="https://linkedin.com/in/saikat-das-794711243" target="blank"><img align="center" src="https://blog.waalaxy.com/wp-content/uploads/2021/01/LinkedIn-Symbole-768x432.png" alt="saikat-das-794711243" height="30" width="55" /></a>
